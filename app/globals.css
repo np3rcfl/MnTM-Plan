@@ -5,8 +5,16 @@
   --font-space: var(--font-space);
 }
 
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
 body {
   font-family: var(--font-space), ui-sans-serif, system-ui, sans-serif;
+  background: #080d1a;
+  color: #f1f5f9;
+  -webkit-font-smoothing: antialiased;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -16,17 +24,36 @@ h1, h2, h3, h4, h5, h6 {
 .tbd-block {
   border: 2px dashed #fbbf24;
   background-color: rgba(251, 191, 36, 0.04);
-  border-radius: 6px;
+  border-radius: 8px;
   padding: 1rem 1.25rem;
 }
 
 .tbd-label {
-  display: inline-block;
-  font-size: 0.7rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.65rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: #fbbf24;
   margin-bottom: 0.5rem;
   font-family: var(--font-space), monospace;
+}
+
+.card-hover {
+  transition: border-color 200ms, background-color 200ms, transform 200ms;
+}
+
+.card-hover:hover {
+  border-color: rgba(249, 115, 22, 0.3);
+  background-color: rgba(249, 115, 22, 0.03);
+  transform: translateY(-2px);
+}
+
+.grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(255,255,255,0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,0.025) 1px, transparent 1px);
+  background-size: 48px 48px;
 }
