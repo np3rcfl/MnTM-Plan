@@ -6,7 +6,6 @@ import TBD from "@/components/ui/TBD";
 
 const openItems = [
   "Migration scope: one storefront or all three?",
-  "A-Wing content usage rights confirmed?",
   "AOV: what does M&T's average order actually look like?",
   "Who is in the room when this goes to the parents?",
   "Real migration timeline from Owen",
@@ -20,7 +19,7 @@ export default function NextStep() {
           Next Step
         </p>
         <h2 className="font-[family-name:var(--font-bricolage)] text-4xl md:text-5xl font-extrabold text-white mb-4 leading-tight">
-          Five questions
+          Four questions
           <br />
           <span className="text-[#334155]">before this goes to the parents.</span>
         </h2>

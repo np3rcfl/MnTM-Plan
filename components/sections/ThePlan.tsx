@@ -23,12 +23,10 @@ const phases = [
     name: "Social Build",
     tagline: "Build the audience before spending on ads.",
     color: "#3b82f6",
-    what: "Build Instagram from zero. Grow Facebook with consistent, on-brand content. Content mix: AI-generated product and lifestyle posts plus A-Wing's existing high-quality video and photo assets.",
+    what: "Build Instagram from zero. Grow Facebook with consistent, on-brand content. The content mix is primarily AI-generated product and lifestyle posts, with a small supplemental layer of A-Wing's existing high-quality video and photo assets where it fits.",
     why: "Running ads to a brand with no social proof is expensive and inefficient. The audience built in Phase 2 becomes the retargeting pool that makes Phase 3 ads perform above the 1.5x floor.",
     depends: "Begins alongside or shortly after the migration. Driving traffic to a mid-migration site is a waste.",
-    open: (
-      <TBD label="content usage rights: A-Wing's existing assets would be repurposed for MTM's social. Need to confirm ownership before committing to an asset-heavy content calendar." />
-    ),
+    open: null,
   },
   {
     number: "03",
